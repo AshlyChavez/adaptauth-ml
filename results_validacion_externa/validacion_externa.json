@@ -1,0 +1,188 @@
+{
+  "conjunto": {
+    "fuente": "github.com/Addin2nd/ato-risk-scoring, data/login_events.csv.gz (MIT)",
+    "sintetico": true,
+    "eventos_exitosos": 299133,
+    "usuarios": 2500,
+    "particion": {
+      "entrenamiento": 151902,
+      "validacion": 77732,
+      "prueba": 69499,
+      "tomas_de_cuenta_prueba": 112,
+      "usuarios_prueba": 2497
+    }
+  },
+  "adaptauth_v12": {
+    "auc_roc": 0.9724848108641182,
+    "auc_pr": 0.7611863290356532,
+    "f1": 0.7437185929648241,
+    "precision": 0.8505747126436781,
+    "recall": 0.6607142857142857,
+    "fpr": 0.00018735498003948867,
+    "ic95_f1": [
+      0.6333227848101266,
+      0.8323751732796275
+    ],
+    "p_f1_menor_igual_060": 0.0065,
+    "theta1": 0.17,
+    "theta2": 0.18,
+    "decisiones": {
+      "acceso_legitimos": 69374,
+      "acceso_ataques": 38,
+      "otp_legitimos": 6,
+      "otp_ataques": 54,
+      "bloqueo_legitimos": 7,
+      "bloqueo_ataques": 20
+    },
+    "semillas": [
+      {
+        "semilla": 42,
+        "f1": 0.7437185929648241,
+        "precision": 0.8505747126436781,
+        "recall": 0.6607142857142857,
+        "fpr": 0.00018735498003948867,
+        "auc_pr": 0.7611863290356532,
+        "bloqueos_legitimos": 7
+      },
+      {
+        "semilla": 1,
+        "f1": 0.7676767676767676,
+        "precision": 0.8837209302325582,
+        "recall": 0.6785714285714286,
+        "fpr": 0.00014411921541499127,
+        "auc_pr": 0.7664621474616972,
+        "bloqueos_legitimos": 6
+      },
+      {
+        "semilla": 2,
+        "f1": 0.7414634146341464,
+        "precision": 0.8172043010752689,
+        "recall": 0.6785714285714286,
+        "fpr": 0.00024500266620548517,
+        "auc_pr": 0.7440734702083719,
+        "bloqueos_legitimos": 8
+      },
+      {
+        "semilla": 3,
+        "f1": 0.7450980392156864,
+        "precision": 0.8260869565217391,
+        "recall": 0.6785714285714286,
+        "fpr": 0.00023059074466398605,
+        "auc_pr": 0.7526897810174047,
+        "bloqueos_legitimos": 8
+      },
+      {
+        "semilla": 4,
+        "f1": 0.75,
+        "precision": 0.9,
+        "recall": 0.6428571428571429,
+        "fpr": 0.00011529537233199302,
+        "auc_pr": 0.7611029828329324,
+        "bloqueos_legitimos": 5
+      }
+    ]
+  },
+  "reglas_igual_fpr": {
+    "auc_roc": 0.8135363715722789,
+    "auc_pr": 0.14838795219288062,
+    "f1": 0.19047619047619047,
+    "precision": 0.4,
+    "recall": 0.125,
+    "fpr": 0.00030265035237148167,
+    "fpr_validacion_objetivo": 0.0001547648219559694
+  },
+  "bootstrap_usuario": {
+    "recall": {
+      "media": 0.5340500267370394,
+      "ic95": [
+        0.40907490396927015,
+        0.6506071906674317
+      ],
+      "p_bilateral": 0.0
+    },
+    "fpr": {
+      "media": -0.000115251904391443,
+      "ic95": [
+        -0.0002954865744905681,
+        4.2734297218678733e-05
+      ],
+      "p_bilateral": 0.203
+    },
+    "f1": {
+      "media": 0.5500340249845994,
+      "ic95": [
+        0.4403226858139689,
+        0.6428375691541752
+      ],
+      "p_bilateral": 0.0
+    },
+    "usuarios": 2497,
+    "usuarios_con_sospechosos": 48,
+    "replicas": 2000
+  },
+  "mcnemar": {
+    "solo_adaptauth": 60,
+    "solo_reglas": 0,
+    "ambos": 14,
+    "ninguno": 38,
+    "p_exacto": 1.734723475976807e-18
+  },
+  "decisiones_por_escenario": [
+    {
+      "scenario": "brute_force",
+      "eventos": 1,
+      "acceso": 0,
+      "otp": 0,
+      "bloqueo": 1
+    },
+    {
+      "scenario": "credential_stuffing",
+      "eventos": 30,
+      "acceso": 9,
+      "otp": 17,
+      "bloqueo": 4
+    },
+    {
+      "scenario": "new_device",
+      "eventos": 175,
+      "acceso": 175,
+      "otp": 0,
+      "bloqueo": 0
+    },
+    {
+      "scenario": "normal",
+      "eventos": 68245,
+      "acceso": 68245,
+      "otp": 0,
+      "bloqueo": 0
+    },
+    {
+      "scenario": "targeted_ato",
+      "eventos": 81,
+      "acceso": 29,
+      "otp": 37,
+      "bloqueo": 15
+    },
+    {
+      "scenario": "travel_abroad",
+      "eventos": 153,
+      "acceso": 141,
+      "otp": 5,
+      "bloqueo": 7
+    },
+    {
+      "scenario": "travel_domestic",
+      "eventos": 304,
+      "acceso": 303,
+      "otp": 1,
+      "bloqueo": 0
+    },
+    {
+      "scenario": "vpn",
+      "eventos": 510,
+      "acceso": 510,
+      "otp": 0,
+      "bloqueo": 0
+    }
+  ]
+}
