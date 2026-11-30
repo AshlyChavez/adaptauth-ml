@@ -21,6 +21,14 @@ Los datasets no se versionan en el repositorio. Para reproducir los experimentos
 - **Ubicación:** se colocan en `data/CERT_r4.2/`.
 - **Licencia:** CC BY 4.0.
 
+## ATO risk scoring (replicación externa)
+
+- **Fuente:** Addin (2026). *Account takeover detection & login risk scoring*. https://github.com/Addin2nd/ato-risk-scoring
+- **Archivo necesario:** `data/login_events.csv.gz` del repositorio fuente (commit `19ff27a`).
+- **Contenido:** 332 869 intentos de inicio de sesión sintéticos de 2 500 usuarios (mayo a agosto), con tomas de cuenta inyectadas.
+- **Uso:** `python run_validacion_externa.py --data ruta/login_events.csv.gz`.
+- **Licencia:** MIT.
+
 ## Google Colab
 
 Los cuadernos esperan los datos en `MyDrive/AdaptAuth-ML/`. Si el archivo ya está en Drive, no se vuelve a descargar.
