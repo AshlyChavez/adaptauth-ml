@@ -1,0 +1,37 @@
+{
+  "v11": {
+    "f1": 0.03076923076923077,
+    "precision": 1.0,
+    "recall": 0.015625,
+    "fpr": 0.0,
+    "tp": 1,
+    "fp": 0,
+    "auc_pr": 0.09780139736098052,
+    "theta1": 0.21
+  },
+  "v12": {
+    "f1": 0.030303030303030304,
+    "precision": 0.5,
+    "recall": 0.015625,
+    "fpr": 0.00021987686895338611,
+    "tp": 1,
+    "fp": 1,
+    "auc_pr": 0.08482020019472375,
+    "theta1": 0.22
+  },
+  "eventos_julio_agosto": 4612,
+  "composicion": {
+    "julio_agosto": {
+      "sospechosos": 64,
+      "principal": "Angola",
+      "principal_n": 61,
+      "proporcion_principal": 0.953125
+    },
+    "mayo_junio": {
+      "sospechosos": 1577,
+      "principal": "Angola",
+      "principal_n": 685,
+      "proporcion_principal": 0.4343690551680406
+    }
+  }
+}
